@@ -1,0 +1,6 @@
+1 -sum()
+2 -mean()
+3 -count()Count NAN values
+4 -min()
+5 -max()
+6 -std()
